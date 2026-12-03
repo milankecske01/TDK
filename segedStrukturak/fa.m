@@ -1,12 +1,11 @@
 % homoplázia index (HI) nem lesz külön eltárolva, mert a képlete csak (1-CI)
-% a HI rövidítás mindenhol a holofiletikus indexet jelenti.
+% a HI rövidítés mindenhol a holofiletikus indexet jelenti.
 classdef fa
     properties
         szerkezet phytree
         fitchHossz double = -1
-        valodiHossz double = 0
-        szetvalasHossz double = 0
-        AQPontszam double = -1
+        AQU double = -1
+        AQI double = -1
         RI double = -1
         CI double = -1
         JHI double = -1 % súlyozott holofiletikus index
